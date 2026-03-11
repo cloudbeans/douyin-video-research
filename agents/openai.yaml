@@ -1,0 +1,4 @@
+interface:
+  display_name: "Douyin Video Research"
+  short_description: "搜索抖音视频并生成证据化推荐与详细摘要"
+  default_prompt: "Use $douyin-video-research to find good Douyin videos on a topic and summarize each one with evidence."
